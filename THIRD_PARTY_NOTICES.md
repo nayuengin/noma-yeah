@@ -900,7 +900,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-#### `rmcp 3.12.1` (Pre-Relicensing MIT Notice, Model Context Protocol)
+#### `rmcp 3.13.0` (Pre-Relicensing MIT Notice, Model Context Protocol)
 
 `rmcp`'s root `LICENSE` notes that contributions made prior to its Apache-2.0 transition without explicit relicensing consent remain under the MIT License (documentation-only CC-BY-4.0 terms do not apply because no `rmcp` documentation is distributed). Original MIT text from commit `91e8ba6363e2` (<https://github.com/modelcontextprotocol/rust-sdk/blob/91e8ba6363e2/LICENSE>):
 
@@ -1228,8 +1228,8 @@ For dual- or multi-licensed crates (`OR` expressions), this distribution elects 
 | `regex-lite` | `0.1.9` | `MIT OR Apache-2.0` | <https://github.com/rust-lang/regex> |
 | `regex-syntax` | `0.8.12` | `MIT OR Apache-2.0` | <https://github.com/rust-lang/regex> |
 | `rfd` | `0.17.2` | `MIT` | <https://github.com/PolyMeilex/rfd> |
-| `rmcp` | `3.12.1` | `Apache-2.0` | <https://github.com/modelcontextprotocol/rust-sdk/> |
-| `rubato` | `5.1.0` | `MIT OR Apache-2.0` | <https://github.com/HEnquist/rubato> |
+| `rmcp` | `3.13.0` | `Apache-2.0` | <https://github.com/modelcontextprotocol/rust-sdk/> |
+| `rubato` | `5.1.1` | `MIT OR Apache-2.0` | <https://github.com/HEnquist/rubato> |
 | `rustfft` | `6.4.1` | `MIT OR Apache-2.0` | <https://github.com/ejmahler/RustFFT> |
 | `rustix` | `1.1.6` | `Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT` | <https://github.com/bytecodealliance/rustix> |
 | `same-file` | `1.0.6` | `Unlicense/MIT` | <https://github.com/BurntSushi/same-file> |
@@ -1262,7 +1262,7 @@ For dual- or multi-licensed crates (`OR` expressions), this distribution elects 
 | `tiff` | `0.11.3` | `MIT` | <https://github.com/image-rs/image-tiff> |
 | `tinystr` | `0.8.5` | `Unicode-3.0` | <https://github.com/unicode-org/icu4x> |
 | `tinyvec` | `1.13.3` | `Zlib OR Apache-2.0 OR MIT` | <https://github.com/Lokathor/tinyvec> |
-| `tokio` | `1.54.1` | `MIT` | <https://github.com/tokio-rs/tokio> |
+| `tokio` | `1.54.2` | `MIT` | <https://github.com/tokio-rs/tokio> |
 | `tokio-util` | `0.7.20` | `MIT` | <https://github.com/tokio-rs/tokio> |
 | `tracing` | `0.1.44` | `MIT` | <https://github.com/tokio-rs/tracing> |
 | `tracing-core` | `0.1.36` | `MIT` | <https://github.com/tokio-rs/tracing> |
@@ -3668,7 +3668,7 @@ THE SOFTWARE.
 
 Applies to:
 
-- `tokio 1.54.1` (`MIT`, file: `LICENSE`)
+- `tokio 1.54.2` (`MIT`, file: `LICENSE`)
 - `tokio-util 0.7.20` (`MIT`, file: `LICENSE`)
 
 ```text
@@ -6267,7 +6267,7 @@ SOFTWARE.
 
 Applies to:
 
-- `rmcp 3.12.1` (`Apache-2.0`, file: `LICENSE`)
+- `rmcp 3.13.0` (`Apache-2.0`, file: `LICENSE`)
 
 ```text
 The MCP project is undergoing a licensing transition from the MIT License to the Apache License, Version 2.0 ("Apache-2.0"). All new code and specification contributions to the project are licensed under Apache-2.0. Documentation contributions (excluding specifications) are licensed under CC-BY-4.0.
@@ -6492,7 +6492,7 @@ the full license text.
 
 Applies to:
 
-- `rubato 5.1.0` (`MIT OR Apache-2.0`, file: `LICENSE-MIT`)
+- `rubato 5.1.1` (`MIT OR Apache-2.0`, file: `LICENSE-MIT`)
 
 ```text
 Copyright (c) 2020 Henrik Enquist
