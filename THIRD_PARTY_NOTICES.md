@@ -2,7 +2,7 @@
 
 NomaYeah is distributed under the MIT License (`Copyright (c) 2026 nayuengin`; repository: `LICENSE`, installed copy: `LICENSE-MIT.txt` alongside this file in `legal/`, relink kit: `legal/LICENSE`). Both the Windows installer (`NomaYeah_<version>_x64-setup.exe`, shipping `nomayeah.exe` and `nomayeah-mcp.exe`) and the macOS Apple Silicon app bundle archive (`NomaYeah_<version>_macos-arm64.zip`, shipping `NomaYeah.app/Contents/MacOS/nomayeah` and `NomaYeah.app/Contents/MacOS/nomayeah-mcp`) ship the desktop GUI and the local MCP stdio server, both statically linked against `wav_silence_normalizer_lib`.
 
-> **Reproducibility**: This file is generated deterministically from `Cargo.lock` as the union of distributed binary targets `x86_64-pc-windows-msvc` + `aarch64-apple-darwin` (260 statically linked runtime crates, excluding compile-time-only proc-macros) plus verified supplemental disclosures for non-crate installer components, source-embedded notices, generated bindings, and Unicode data tables by running:
+> **Reproducibility**: This file is generated deterministically from `Cargo.lock` as the union of distributed binary targets `x86_64-pc-windows-msvc` + `aarch64-apple-darwin` (261 statically linked runtime crates, excluding compile-time-only proc-macros) plus verified supplemental disclosures for non-crate installer components, source-embedded notices, generated bindings, and Unicode data tables by running:
 >
 > ```bash
 > cargo xtask notices
@@ -900,7 +900,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-#### `rmcp 3.16.0` (Pre-Relicensing MIT Notice, Model Context Protocol)
+#### `rmcp 3.17.0` (Pre-Relicensing MIT Notice, Model Context Protocol)
 
 `rmcp`'s root `LICENSE` notes that contributions made prior to its Apache-2.0 transition without explicit relicensing consent remain under the MIT License (documentation-only CC-BY-4.0 terms do not apply because no `rmcp` documentation is distributed). Original MIT text from commit `91e8ba6363e2` (<https://github.com/modelcontextprotocol/rust-sdk/blob/91e8ba6363e2/LICENSE>):
 
@@ -1041,7 +1041,7 @@ authorization of the copyright holder.
 
 ---
 
-## 7. Statically Linked Rust Crates (260 crates, `x86_64-pc-windows-msvc` + `aarch64-apple-darwin`)
+## 7. Statically Linked Rust Crates (261 crates, `x86_64-pc-windows-msvc` + `aarch64-apple-darwin`)
 
 For dual- or multi-licensed crates (`OR` expressions), this distribution elects a permissive license explicitly allowed by `deny.toml` (`MIT`, `Apache-2.0`, `Apache-2.0 WITH LLVM-exception`, `BSD-2-Clause`, `BSD-3-Clause`, `ISC`, `Zlib`, or `Unicode-3.0`). In particular, for `Unlicense OR MIT` crates (`byteorder`, `byteorder-lite`, `jiff`, `jiff-core`, `memchr`, `same-file`, `winapi-util`) and `0BSD OR ...` crates (`adler2`, `audio-codec-algorithms`), this distribution elects `MIT` or `Apache-2.0` in alignment with `deny.toml` and includes their corresponding license texts in Section 8. Copyleft exceptions (`LGPL-3.0` for `mp3lame-*`, `MPL-2.0` for `symphonia*`) and `BSL-1.0` (`clipboard-win`, `error-code`) are explicitly scoped in `deny.toml`.
 
@@ -1228,7 +1228,7 @@ For dual- or multi-licensed crates (`OR` expressions), this distribution elects 
 | `regex-lite` | `0.1.9` | `MIT OR Apache-2.0` | <https://github.com/rust-lang/regex> |
 | `regex-syntax` | `0.8.12` | `MIT OR Apache-2.0` | <https://github.com/rust-lang/regex> |
 | `rfd` | `0.17.2` | `MIT` | <https://github.com/PolyMeilex/rfd> |
-| `rmcp` | `3.16.0` | `Apache-2.0` | <https://github.com/modelcontextprotocol/rust-sdk/> |
+| `rmcp` | `3.17.0` | `Apache-2.0` | <https://github.com/modelcontextprotocol/rust-sdk/> |
 | `rubato` | `5.1.1` | `MIT OR Apache-2.0` | <https://github.com/HEnquist/rubato> |
 | `rustfft` | `6.4.1` | `MIT OR Apache-2.0` | <https://github.com/ejmahler/RustFFT> |
 | `rustix` | `1.1.6` | `Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT` | <https://github.com/bytecodealliance/rustix> |
@@ -1258,11 +1258,11 @@ For dual- or multi-licensed crates (`OR` expressions), this distribution elects 
 | `symphonia-format-ogg` | `0.6.1` | `MPL-2.0` | <https://github.com/pdeljanov/Symphonia> |
 | `symphonia-metadata` | `0.6.1` | `MPL-2.0` | <https://github.com/pdeljanov/Symphonia> |
 | `tempfile` | `3.27.0` | `MIT OR Apache-2.0` | <https://github.com/Stebalien/tempfile> |
-| `thiserror` | `2.0.21` | `MIT OR Apache-2.0` | <https://github.com/dtolnay/thiserror> |
+| `thiserror` | `2.0.24` | `MIT OR Apache-2.0` | <https://github.com/dtolnay/thiserror> |
 | `tiff` | `0.11.3` | `MIT` | <https://github.com/image-rs/image-tiff> |
 | `tinystr` | `0.8.5` | `Unicode-3.0` | <https://github.com/unicode-org/icu4x> |
 | `tinyvec` | `1.13.3` | `Zlib OR Apache-2.0 OR MIT` | <https://github.com/Lokathor/tinyvec> |
-| `tokio` | `1.54.2` | `MIT` | <https://github.com/tokio-rs/tokio> |
+| `tokio` | `1.55.0` | `MIT` | <https://github.com/tokio-rs/tokio> |
 | `tokio-util` | `0.7.20` | `MIT` | <https://github.com/tokio-rs/tokio> |
 | `tracing` | `0.1.44` | `MIT` | <https://github.com/tokio-rs/tracing> |
 | `tracing-core` | `0.1.36` | `MIT` | <https://github.com/tokio-rs/tracing> |
@@ -1287,6 +1287,7 @@ For dual- or multi-licensed crates (`OR` expressions), this distribution elects 
 | `windows-collections` | `0.3.2` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
 | `windows-core` | `0.62.2` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
 | `windows-future` | `0.3.2` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
+| `windows-link` | `0.101.0` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
 | `windows-link` | `0.2.1` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
 | `windows-numerics` | `0.3.1` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
 | `windows-result` | `0.4.1` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
@@ -1376,7 +1377,7 @@ Applies to:
 - `serde_core 1.0.230` (`MIT OR Apache-2.0`, file: `LICENSE-MIT`)
 - `serde_json 1.0.157` (`MIT OR Apache-2.0`, file: `LICENSE-MIT`)
 - `smol_str 0.2.2` (`MIT OR Apache-2.0`, file: `LICENSE-MIT`)
-- `thiserror 2.0.21` (`MIT OR Apache-2.0`, file: `LICENSE-MIT`)
+- `thiserror 2.0.24` (`MIT OR Apache-2.0`, file: `LICENSE-MIT`)
 - `zmij 1.0.23` (`MIT`, file: `LICENSE-MIT`)
 
 ```text
@@ -1482,6 +1483,7 @@ Applies to:
 - `windows-collections 0.3.2` (`MIT OR Apache-2.0`, file: `license-mit`)
 - `windows-core 0.62.2` (`MIT OR Apache-2.0`, file: `license-mit`)
 - `windows-future 0.3.2` (`MIT OR Apache-2.0`, file: `license-mit`)
+- `windows-link 0.101.0` (`MIT OR Apache-2.0`, file: `license-mit`)
 - `windows-link 0.2.1` (`MIT OR Apache-2.0`, file: `license-mit`)
 - `windows-numerics 0.3.1` (`MIT OR Apache-2.0`, file: `license-mit`)
 - `windows-result 0.4.1` (`MIT OR Apache-2.0`, file: `license-mit`)
@@ -3668,7 +3670,7 @@ THE SOFTWARE.
 
 Applies to:
 
-- `tokio 1.54.2` (`MIT`, file: `LICENSE`)
+- `tokio 1.55.0` (`MIT`, file: `LICENSE`)
 - `tokio-util 0.7.20` (`MIT`, file: `LICENSE`)
 
 ```text
@@ -6267,7 +6269,7 @@ SOFTWARE.
 
 Applies to:
 
-- `rmcp 3.16.0` (`Apache-2.0`, file: `LICENSE`)
+- `rmcp 3.17.0` (`Apache-2.0`, file: `LICENSE`)
 
 ```text
 The MCP project is undergoing a licensing transition from the MIT License to the Apache License, Version 2.0 ("Apache-2.0"). All new code and specification contributions to the project are licensed under Apache-2.0. Documentation contributions (excluding specifications) are licensed under CC-BY-4.0.
