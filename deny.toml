@@ -17,16 +17,6 @@ yanked = "deny"
 # of the egui / winit stack can flag as unmaintained without an immediate
 # migration path; upgrading egui is the fix vector.
 unmaintained = "workspace"
-# RUSTSEC-2026-0724 (zbus < 6.9.0, D-Bus unknown-header-field DoS): zbus only
-# enters the graph through Linux-only dependencies (accesskit_unix via
-# eframe/accesskit, and opener's reveal feature); the shipped Windows and
-# macOS arm64 binaries do not contain it, and no Linux binary is distributed.
-# The fix exists only in zbus 6.9.0+, which accesskit_unix 0.24.2 (zbus ^5.19)
-# and opener 0.9.0 (zbus ^5) cannot accept yet. Remove this ignore as soon as
-# those upstreams allow zbus 6.
-ignore = [
-    { id = "RUSTSEC-2026-0724", reason = "Linux-only transitive zbus (accesskit_unix/opener); not in shipped Windows/macOS binaries; patched only in zbus >=6.9.0 which upstreams cannot accept yet" },
-]
 
 [licenses]
 version = 2

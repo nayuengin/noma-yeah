@@ -2,7 +2,7 @@
 
 NomaYeah is distributed under the MIT License (`Copyright (c) 2026 nayuengin`; repository: `LICENSE`, installed copy: `LICENSE-MIT.txt` alongside this file in `legal/`, relink kit: `legal/LICENSE`). Both the Windows installer (`NomaYeah_<version>_x64-setup.exe`, shipping `nomayeah.exe` and `nomayeah-mcp.exe`) and the macOS Apple Silicon app bundle archive (`NomaYeah_<version>_macos-arm64.zip`, shipping `NomaYeah.app/Contents/MacOS/nomayeah` and `NomaYeah.app/Contents/MacOS/nomayeah-mcp`) ship the desktop GUI and the local MCP stdio server, both statically linked against `wav_silence_normalizer_lib`.
 
-> **Reproducibility**: This file is generated deterministically from `Cargo.lock` as the union of distributed binary targets `x86_64-pc-windows-msvc` + `aarch64-apple-darwin` (261 statically linked runtime crates, excluding compile-time-only proc-macros) plus verified supplemental disclosures for non-crate installer components, source-embedded notices, generated bindings, and Unicode data tables by running:
+> **Reproducibility**: This file is generated deterministically from `Cargo.lock` as the union of distributed binary targets `x86_64-pc-windows-msvc` + `aarch64-apple-darwin` (262 statically linked runtime crates, excluding compile-time-only proc-macros) plus verified supplemental disclosures for non-crate installer components, source-embedded notices, generated bindings, and Unicode data tables by running:
 >
 > ```bash
 > cargo xtask notices
@@ -1041,7 +1041,7 @@ authorization of the copyright holder.
 
 ---
 
-## 7. Statically Linked Rust Crates (261 crates, `x86_64-pc-windows-msvc` + `aarch64-apple-darwin`)
+## 7. Statically Linked Rust Crates (262 crates, `x86_64-pc-windows-msvc` + `aarch64-apple-darwin`)
 
 For dual- or multi-licensed crates (`OR` expressions), this distribution elects a permissive license explicitly allowed by `deny.toml` (`MIT`, `Apache-2.0`, `Apache-2.0 WITH LLVM-exception`, `BSD-2-Clause`, `BSD-3-Clause`, `ISC`, `Zlib`, or `Unicode-3.0`). In particular, for `Unlicense OR MIT` crates (`byteorder`, `byteorder-lite`, `jiff`, `jiff-core`, `memchr`, `same-file`, `winapi-util`) and `0BSD OR ...` crates (`adler2`, `audio-codec-algorithms`), this distribution elects `MIT` or `Apache-2.0` in alignment with `deny.toml` and includes their corresponding license texts in Section 8. Copyleft exceptions (`LGPL-3.0` for `mp3lame-*`, `MPL-2.0` for `symphonia*`) and `BSL-1.0` (`clipboard-win`, `error-code`) are explicitly scoped in `deny.toml`.
 
@@ -1293,6 +1293,7 @@ For dual- or multi-licensed crates (`OR` expressions), this distribution elects 
 | `windows-result` | `0.4.1` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
 | `windows-strings` | `0.5.1` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
 | `windows-sys` | `0.52.0` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
+| `windows-sys` | `0.59.0` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
 | `windows-sys` | `0.61.2` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
 | `windows-targets` | `0.52.6` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
 | `windows-threading` | `0.2.1` | `MIT OR Apache-2.0` | <https://github.com/microsoft/windows-rs> |
@@ -1489,6 +1490,7 @@ Applies to:
 - `windows-result 0.4.1` (`MIT OR Apache-2.0`, file: `license-mit`)
 - `windows-strings 0.5.1` (`MIT OR Apache-2.0`, file: `license-mit`)
 - `windows-sys 0.52.0` (`MIT OR Apache-2.0`, file: `license-mit`)
+- `windows-sys 0.59.0` (`MIT OR Apache-2.0`, file: `license-mit`)
 - `windows-sys 0.61.2` (`MIT OR Apache-2.0`, file: `license-mit`)
 - `windows-targets 0.52.6` (`MIT OR Apache-2.0`, file: `license-mit`)
 - `windows-threading 0.2.1` (`MIT OR Apache-2.0`, file: `license-mit`)
